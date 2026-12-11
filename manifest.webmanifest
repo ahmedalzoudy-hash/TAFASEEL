@@ -1,15 +1,14 @@
 {
- "name": "TAFASEEL",
- "short_name": "TAFASEEL",
- "description": "عهدة أعمال البناء: تسجيل المصروفات وكشف A4",
+ "name": "عهدة أعمال البناء",
+ "short_name": "العهدة",
+ "description": "تسجيل مصروفات العهدة وإصدار كشف A4",
  "lang": "ar",
  "dir": "rtl",
- "id": "./index.html",
  "start_url": "./index.html",
  "scope": "./",
  "display": "standalone",
  "orientation": "portrait",
- "background_color": "#FFFFFF",
+ "background_color": "#F3F4F7",
  "theme_color": "#1F3864",
  "icons": [
   {
